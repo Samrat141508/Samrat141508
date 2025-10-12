@@ -7,7 +7,7 @@
 
 ## 🔹 About Me  
 - 🌱 Recently graduated in **Economics** (National University, Bangladesh)  
-- 💻 Skilled in **Excel, Google Sheets, SQL, Python (Pandas, NumPy), Power BI, Looker Studio**  
+- 💻 Skilled in **Excel, Google Sheets, SQL, Python (Pandas, NumPy, Matplotlib, Seaborn), Power BI, Looker Studio**  
 - 📊 Experienced in **data cleaning, visualization, dashboard building, and reporting**  
 - 🎯 Interested in **statistical analysis, KPI development, customer segmentation (RFM), and trend analysis**  
 - 🚀 Currently learning advanced **Power BI, SQL optimization, and Machine Learning basics**  
@@ -15,7 +15,7 @@
 ---
 
 ## 🛠️ Skills & Tools  
-- **Languages:** Python (Pandas, NumPy), SQL  
+- **Languages:** Python (Pandas, NumPy, Matplotlib, Seaborn), SQL  
 - **Visualization & BI:** Power BI, Looker Studio, Tableau (basic)  
 - **Spreadsheets:** Excel (Advanced Formulas, PivotTables, Power Query), Google Sheets  
 - **Statistics:** Hypothesis Testing, Regression, Time Series  
@@ -38,7 +38,7 @@
 ---
 
 ## 📫 Connect With Me  
-- 💼 LinkedIn: [Your LinkedIn Profile](#)  
+- 💼 LinkedIn: [https://www.linkedin.com/in/md-samrat-akbar-/](#)  
 - 📧 Email: **mdsamratakbar557@gmail.com**  
 - 🌍 Portfolio / Blog: [Add if available]  
 
