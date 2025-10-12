@@ -38,7 +38,7 @@
 ---
 
 ## 📫 Connect With Me  
-- 💼 LinkedIn: [https://www.linkedin.com/in/md-samrat-akbar-/](#)  
+- 💼 LinkedIn: https://www.linkedin.com/in/md-samrat-akbar-/  
 - 📧 Email: **mdsamratakbar557@gmail.com**  
 - 🌍 Portfolio / Blog: [Add if available]  
 
