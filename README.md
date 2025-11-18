@@ -27,8 +27,8 @@
 - Nigeria-E-commerce-Sales-Data- — Power BI dashboard with KPIs (Revenue, Profit, AOV, Regional Trends)  
   👉 [View Project](https://github.com/Samrat141508/PowerBi-Project-Nigeria-E-commerce-Sales-Data-)  
 
-- **Customer Segmentation (RFM Analysis)** — Python & SQL based segmentation with visualizations  
-  👉 [View Project](#)  
+- **Python Eda ** — Ecommerce Sales Data   
+  👉 [View Project](https://github.com/Samrat141508/Python-Eda-Project)  
 
 - **KPI Automation Report** — Automated Excel/Google Sheets report with advanced formulas  
   👉 [View Project](#)  
