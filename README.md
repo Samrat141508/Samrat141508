@@ -24,7 +24,7 @@
 ---
 
 ## 📂 Featured Projects  
-- **Sales Performance Dashboard** — Power BI dashboard with KPIs (Revenue, Profit, AOV, Regional Trends)  
+- Nigeria-E-commerce-Sales-Data- — Power BI dashboard with KPIs (Revenue, Profit, AOV, Regional Trends)  
   👉 [View Project](https://github.com/Samrat141508/PowerBi-Project-Nigeria-E-commerce-Sales-Data-)  
 
 - **Customer Segmentation (RFM Analysis)** — Python & SQL based segmentation with visualizations  
