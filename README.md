@@ -30,8 +30,8 @@
 - **Python Eda ** — Ecommerce Sales Data   
   👉 [View Project](https://github.com/Samrat141508/Python-Eda-Project)  
 
-- **KPI Automation Report** — Automated Excel/Google Sheets report with advanced formulas  
-  👉 [View Project](#)  
+- **Bangladesh Police Crime Data Analysis** — Automated Excel report with advanced formulas  
+  👉 [View Project](https://github.com/Samrat141508/Bangladesh-Police-Crime-Cases-Analysis)  
 
 *(Add links to your GitHub repos or Power BI dashboards here)*  
 
